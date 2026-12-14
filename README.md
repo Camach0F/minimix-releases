@@ -7,7 +7,7 @@
     <img src="img/descargar.png" alt="Descargar MiniMix para Windows" width="300">
   </a>
   <br>
-  <sub>Windows 10 u 11 de 64 bits · Descarga gratuita · Se actualiza sola</sub>
+  <sub><b>De momento, solo para Windows</b> (10 u 11 de 64 bits) · Descarga gratuita · Se actualiza sola</sub>
   <br><br>
   <a href="https://camach0f.github.io/minimix-releases/">Página web</a> ·
   <a href="https://github.com/Camach0F/minimix-releases/releases">Versiones</a> ·
