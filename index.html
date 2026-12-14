@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MiniMix · Mezclador para Behringer X-TOUCH MINI</title>
+  <meta name="description" content="Controla el volumen de cada app, los canales de audio y Discord con el Behringer X-TOUCH MINI. Para Windows.">
+  <link rel="icon" href="img/icono.png">
+  <style>
+    :root { color-scheme: dark; --bg: #0d0f13; --panel: #161a21; --line: #2a303b; --text: #e9ecf2; --muted: #9aa2b2; --accent: #ff9f43; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: radial-gradient(1100px 600px at 50% -10%, #212838, var(--bg) 65%) no-repeat, var(--bg); color: var(--text); font: 16px/1.6 "Segoe UI", system-ui, sans-serif; }
+    main { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+    header { text-align: center; padding: 64px 0 32px; }
+    header img { width: 96px; height: 96px; }
+    h1 { margin: 12px 0 4px; font-size: clamp(36px, 7vw, 56px); line-height: 1.1; }
+    header p { margin: 0 auto; max-width: 620px; color: var(--muted); font-size: 19px; }
+    .button { display: inline-block; margin-top: 26px; padding: 14px 30px; border-radius: 12px; background: var(--accent); color: #1a1005; font-weight: 700; text-decoration: none; font-size: 18px; }
+    .button:hover { filter: brightness(1.08); }
+    .small { display: block; margin-top: 10px; color: var(--muted); font-size: 14px; }
+    figure { margin: 32px 0; text-align: center; }
+    figure img { max-width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); box-shadow: 0 24px 60px #0009; }
+    figure.pill img { border: 0; box-shadow: none; width: 300px; }
+    figcaption { margin-top: 12px; color: var(--muted); font-size: 14px; }
+    h2 { margin: 56px 0 16px; font-size: 28px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .card { padding: 18px 20px; border-radius: 14px; background: var(--panel); border: 1px solid var(--line); }
+    .card h3 { margin: 0 0 6px; font-size: 17px; color: var(--accent); }
+    .card p { margin: 0; color: var(--muted); }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); }
+    code { padding: 1px 6px; border-radius: 6px; background: #ffffff14; }
+    footer { margin-top: 64px; padding: 24px 0 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; text-align: center; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="img/icono.png" alt="">
+    <h1>MiniMix</h1>
+    <p>Convierte el Behringer X-TOUCH MINI en una mesa de volumen para tu PC: cada encoder controla una app, un canal de audio o Discord.</p>
+    <a class="button" href="https://github.com/Camach0F/minimix-releases/releases/latest/download/MiniMix-Setup.exe">Descargar para Windows</a>
+    <span class="small">Windows 10 u 11 de 64 bits · Descarga gratuita · Se actualiza sola</span>
+  </header>
+
+  <figure>
+    <img src="img/ventana.png" width="1770" height="900" alt="Ventana de MiniMix con los ocho encoders, los botones, el fader y el editor">
+    <figcaption>La ventana refleja el aparato y deja cambiar cualquier control.</figcaption>
+  </figure>
+
+  <h2>Qué hace</h2>
+  <div class="grid">
+    <div class="card"><h3>Volumen por app</h3><p>Spotify, el navegador, el juego… una sola app o varias en el mismo encoder.</p></div>
+    <div class="card"><h3>Canales de audio</h3><p>Cualquier salida o entrada de Windows, incluidos los canales virtuales como los de SteelSeries Sonar.</p></div>
+    <div class="card"><h3>Discord</h3><p>Volumen de micrófono y de salida, silenciar y ensordecer. Necesita una aplicación propia de Discord.</p></div>
+    <div class="card"><h3>Botones a tu gusto</h3><p>Silenciar, play y pausa, abrir apps, pulsar teclas, ejecutar comandos o cambiar la salida. Con nombre e icono propios.</p></div>
+    <div class="card"><h3>Recuerda los volúmenes</h3><p>Al encender el PC los repone y las luces de los encoders quedan como estaban.</p></div>
+    <div class="card"><h3>Fader de mesa</h3><p>Marcado de -∞ a +10: el 0 es el 80 % del volumen y el +10 el 100 %.</p></div>
+  </div>
+
+  <figure>
+    <img src="img/botones.png" width="1770" height="900" alt="Editor de un botón con el selector de iconos">
+    <figcaption>Cada botón puede tener su acción, su nombre y su icono.</figcaption>
+  </figure>
+
+  <figure class="pill">
+    <img src="img/indicador.png" width="420" height="75" alt="Indicador de volumen en pantalla">
+    <figcaption>Un indicador discreto, abajo en el centro, al tocar la mesa.</figcaption>
+  </figure>
+
+  <h2>Instalación</h2>
+  <ol>
+    <li>Descarga <code>MiniMix-Setup.exe</code> y ábrelo. Se instala solo para tu usuario, sin permisos de administrador.</li>
+    <li>El instalador no está firmado. Si Windows muestra «Windows protegió su PC», pulsa <b>Más información</b> y <b>Ejecutar de todas formas</b>.</li>
+    <li>Conecta el X-TOUCH MINI por USB y cierra otros programas que lo usen.</li>
+    <li>Marca <b>Abrir al iniciar sesión</b> si quieres que arranque con Windows. Al cerrar la ventana sigue funcionando junto al reloj.</li>
+  </ol>
+
+  <h2>Conectar Discord</h2>
+  <ol>
+    <li>En <a href="https://discord.com/developers/applications">discord.com/developers</a>, crea o abre tu aplicación.</li>
+    <li>En <b>OAuth2</b>, añade <code>http://localhost</code> en <b>Redirects</b> y guarda.</li>
+    <li>En MiniMix pulsa <b>Discord…</b>, escribe el Client ID y el Client Secret y pulsa <b>Conectar</b>.</li>
+  </ol>
+
+  <h2>Privacidad</h2>
+  <p>MiniMix no graba audio ni envía estadísticas. Se conecta a GitHub para buscar actualizaciones y, si la configuras, a Discord. El acceso a Discord se guarda cifrado en tu PC.</p>
+
+  <footer>
+    MiniMix es un proyecto independiente, sin relación con Behringer, Microsoft, Discord ni SteelSeries. Las marcas son de sus dueños.
+  </footer>
+</main>
+</body>
+</html>
